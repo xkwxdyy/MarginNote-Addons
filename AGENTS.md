@@ -9,6 +9,7 @@ the workspace manifest rather than assuming that the Git root contains addons.
 - Use the explicit workspace and project roots when building or updating addons.
 - Ordinary checks must not upload, deploy, install addons, change versions or push.
 - Report source checks, package verification and device acceptance separately.
+- For web-panel dynamic scripts, mn.call errors and logging, follow the version-scoped [MarginNote 5 verification](../Resources/MarginNote5网页面板核验.md). Keep Promise results and exceptions separate; mn.log has no success receipt. Bundled CSP and native log symbols do not prove live panel permissions or UI acceptance.
 - A merged pull request does not complete outstanding Mac or iPad acceptance.
 - Do not read, modify, migrate or automate Cursor-specific content.
 
