@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "topic": "source-search-followup",
+  "changes": [
+    {
+      "id": "workspace-source-cleanup-followup-20261026",
+      "type": "changed",
+      "zh": "复核实际文件和生成流程，记录物理清理与恢复核验的维护边界。",
+      "changelog": false,
+      "announce": false
+    }
+  ]
+}
