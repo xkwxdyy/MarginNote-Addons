@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
-const allowed = new Set(['.gitignore', 'AGENTS.md', 'README.md', 'addon-workspace.example.json',
+const allowed = new Set(['.gitignore', '.ignore', 'AGENTS.md', 'README.md', 'addon-workspace.example.json',
   'batch_build_addons.sh', 'batch_fetch_latest_addons.sh']);
 const paths = execFileSync('git', ['ls-files', '-z'], {encoding: 'utf8'}).split('\0').filter(Boolean);
 for (const name of paths) {
