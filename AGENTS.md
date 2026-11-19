@@ -3,14 +3,19 @@
 This directory is the canonical development workspace. Resolve projects through
 the workspace manifest rather than assuming that the Git root contains addons.
 
+## Workspace guidance
+
+Before working in this repository, search upward from its Git root for a directory containing both `AGENTS.md` and `MarginNote Addon/Tooling/internal/config/workspace-catalog.json`. That directory is the MarginNote Develop workspace. Read its `AGENTS.md` once per task before proceeding. If no such directory exists in a standalone checkout, follow this repository's guidance.
+
+## Development and publication
+
 - MNPinner and MNLiterature source, history and implementation materials are private.
 - The entry repository contains reviewed public documentation and templates only.
 - Keep each existing repository's history and local changes intact.
-- Record confirmed bugs promptly in the appropriate GitHub repository by creating or updating Issues, without asking for confirmation each time. This standing authorization covers defect descriptions, progress and verification records; it does not authorize closing unresolved Issues, pushing code or publishing releases. (User confirmed 2026-10-28.)
 - Use the explicit workspace and project roots when building or updating addons.
 - Ordinary checks must not upload, deploy, install addons, change versions or push.
 - Report source checks, package verification and device acceptance separately.
-- For web-panel dynamic scripts, mn.call and mn.api errors, response types and logging, follow the version-scoped [MarginNote 5 verification](../Resources/MarginNote5网页面板核验.md). For mn.api, JSON error bodies may resolve, text/blob/arrayBuffer HTTP failures reject with status and optional code, and response returns the raw Response for caller-side ok/status checks. Put the call expression and await together inside try; body encoding and Headers construction may throw synchronously. Bodies other than strings, null or undefined are JSON encoded rather than passed through as generic fetch bodies. mn.log has no success receipt. Bundled CSP and native log symbols do not prove live panel permissions or UI acceptance.
+- In MarginNote Develop, follow the shared guide to the version-scoped WebView, call, network and logging rules. Verify host behavior against the target build.
 - A merged pull request does not complete outstanding Mac or iPad acceptance.
 - Do not read, modify, migrate or automate Cursor-specific content.
 
@@ -32,4 +37,4 @@ Use Infrastructure/reference-sources.json to select sources before using Infrast
 
 The synchronization tool must read the current retired_local_repositories policy even with an alternate or historical manifest. Reject retired names before all Git operations; a missing or malformed current policy stops synchronization. Do not restore retired entries, clone them under another collection, or use recovery archives as discovery inputs. Existing MCP program paths in Tooling remain valid; the documentation --root must point to the retained clean upstream corpus.
 
-Reserve the existing mn-docs client key for the local classic documentation stdio service (discover_docs/read_doc). Use mn-docs-devsite for a future connection to https://dev.marginnote.com.cn/mcp; the upstream template uses the colliding name mn-docs and must not overwrite existing configuration. The remote service covers scene templates, web panels, scaffolding and panel OpenAPI. Inspect endpoint, transport, corpus and tools before selecting a service. Remote submit_feedback requires explicit authorization to send feedback. Use the site language code zh-CN for Chinese search and en for English; zh is not interchangeable with zh-CN. Use the remote virtual documentation filesystem when search results are irrelevant; it is not a local shell. Current tutorial/API lookup is also available through the Template workspace tools/lookup_capability.py --current; the default remains an archived compatibility lookup. See the [current capability overview](../MarginNote%20Template/docs/current-capabilities.md). See the [verified division of responsibilities](../Resources/MarginNote文档MCP分工.md).
+Select the documentation service through the shared guide when working in MarginNote Develop. Use the relevant version-scoped sources under the existing infrastructure registry.
