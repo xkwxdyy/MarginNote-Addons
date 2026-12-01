@@ -12,7 +12,7 @@ Before working in this repository, search upward from its Git root for a directo
 - MNPinner and MNLiterature source, history and implementation materials are private.
 - The entry repository contains reviewed public documentation and templates only.
 - Keep each existing repository's history and local changes intact.
-- Use the explicit workspace and project roots when building or updating addons.
+- Use the explicit workspace and project roots when building or updating addons. Do not package multi-asset plugins (such as `mntoolbar` or `mnliterature`) with bare `mnaddon build`; use `batch_build_addons.sh --plugin <name>` (or project-local `ci/build-candidate.py`) and compare archive entry count and key asset directories against the prior release baseline before handoff.
 - Ordinary checks must not upload, deploy, install addons, change versions or push.
 - Report source checks, package verification and device acceptance separately.
 - In MarginNote Develop, follow the shared guide to the version-scoped WebView, call, network and logging rules. Verify host behavior against the target build.
