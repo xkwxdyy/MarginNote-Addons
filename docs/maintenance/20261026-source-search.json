@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "topic": "source-cleanup",
+  "changes": [
+    {
+      "id": "source-cleanup-20261026",
+      "type": "changed",
+      "zh": "为正式源码建立独立检索范围，排除历史副本与生成物。",
+      "changelog": false,
+      "announce": false
+    }
+  ]
+}

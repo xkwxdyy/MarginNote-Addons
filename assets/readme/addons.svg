@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">MarginNote Addons</title>
+  <desc id="desc">知识检索、评论整理与阅读导航的插件入口示意。</desc>
+  <rect width="1200" height="320" rx="20" fill="#f4f7fb"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" fill="#182431">
+    <text x="56" y="88" font-size="58" font-weight="700">MarginNote Addons</text>
+    <text x="58" y="137" font-size="30" fill="#425c74">知识检索 · 评论整理 · 阅读导航</text>
+    <path d="M58 174H1142" stroke="#cbd7e3"/>
+    <g transform="translate(58 206)">
+      <path d="M0 0H24V48H0Z" fill="#2463a5"/>
+      <text x="44" y="22" font-size="28" font-weight="600">Knowledge Base</text>
+      <text x="44" y="59" font-size="22" fill="#425c74">搜索与组织卡片</text>
+    </g>
+    <g transform="translate(462 206)">
+      <rect x="0" y="1" width="22" height="22" rx="3" fill="none" stroke="#2463a5" stroke-width="3"/>
+      <path d="m5 12 5 5 11-13" fill="none" stroke="#2463a5" stroke-width="3"/>
+      <text x="42" y="22" font-size="28" font-weight="600">Comment Manager</text>
+      <text x="42" y="59" font-size="22" fill="#425c74">选择与整理评论</text>
+    </g>
+    <g transform="translate(900 206)">
+      <path d="M0 1H20V32L10 25 0 32Z" fill="#2463a5"/>
+      <text x="40" y="22" font-size="28" font-weight="600">Reading</text>
+      <text x="40" y="59" font-size="22" fill="#425c74">Pin 与文献</text>
+    </g>
+  </g>
+</svg>
